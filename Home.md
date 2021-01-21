@@ -2,6 +2,6 @@ Welcome to the Uber_Kenya_Challenge wiki!
 
 Creating the Experiment in Sagemaker.
 
-![image](images/create_experiment.JPG)
+![create_exp](images/create_experiment.JPG)
 
 

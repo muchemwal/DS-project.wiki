@@ -9,6 +9,9 @@ Job Parameters.
 Job Metrics.
 ![jobm](https://github.com/muchemwal/Uber_Kenya_Challenge/blob/main/images/job_metrics.JPG)
 
+Model graphs
+![jobm](https://github.com/muchemwal/Uber_Kenya_Challenge/blob/main/images/graphs.JPG)
+
 Deploy (Realtime / Batch).
 ![deploy](https://github.com/muchemwal/Uber_Kenya_Challenge/blob/main/images/deploy.JPG)
 
